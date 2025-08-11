@@ -1,0 +1,24 @@
+{
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.2.1",
+        "autoprefixer": "^10.4.21",
+        "laravel-vite-plugin": "^0.8.0",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.11"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "watch": "vite build --watch"
+    },
+    "name": "myapp",
+    "version": "1.0.0",
+    "description": "A Laravel application with Vite and React",
+    "type": "module",
+    "license": "MIT",
+    "dependencies": {
+        "@inertiajs/react": "^1.0.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    }
+}
